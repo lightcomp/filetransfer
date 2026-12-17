@@ -26,3 +26,4 @@ Velikost jednoho rámce                          ~ 10 MB
   ft/seznameni.rst
   ft/popis.rst
   ft/refdoc.rst
+  ft/knihovna.rst
